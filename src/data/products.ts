@@ -1,0 +1,337 @@
+export interface Product {
+  id: number;
+  name: string;
+  type: string;
+  price: number;
+  originalPrice?: number;
+  discount?: number;
+  image: string;
+  hoverImage: string;
+  color: string;
+  hoverColor: string;
+}
+
+export const newestProducts: Product[] = [
+  {
+    id: 1,
+    name: "Barbie Pink Ombre' Knitted Sequin Saree",
+    type: "Saree",
+    price: 6999,
+    image: "/placeholder",
+    hoverImage: "/placeholder",
+    color: "from-pink-400 to-pink-600",
+    hoverColor: "from-pink-500 to-pink-700",
+  },
+  {
+    id: 2,
+    name: "Cloud Dancer Knitted Sequin Saree",
+    type: "Saree",
+    price: 5999,
+    image: "/placeholder",
+    hoverImage: "/placeholder",
+    color: "from-gray-100 to-gray-300",
+    hoverColor: "from-gray-200 to-gray-400",
+  },
+  {
+    id: 3,
+    name: "Bisque Cream Knitted Sequin Saree",
+    type: "Saree",
+    price: 5999,
+    image: "/placeholder",
+    hoverImage: "/placeholder",
+    color: "from-amber-100 to-amber-200",
+    hoverColor: "from-amber-200 to-amber-300",
+  },
+  {
+    id: 4,
+    name: "Diva Maroon Knitted Sequin Saree",
+    type: "Saree",
+    price: 5999,
+    image: "/placeholder",
+    hoverImage: "/placeholder",
+    color: "from-red-800 to-red-900",
+    hoverColor: "from-red-700 to-red-800",
+  },
+  {
+    id: 5,
+    name: "Sunset Orange and Yellow Ombre' Knitted Sequin Saree",
+    type: "Saree",
+    price: 6999,
+    image: "/placeholder",
+    hoverImage: "/placeholder",
+    color: "from-orange-400 to-yellow-400",
+    hoverColor: "from-orange-500 to-yellow-500",
+  },
+  {
+    id: 6,
+    name: "Royal Blue Knitted Sequin Saree",
+    type: "Saree",
+    price: 5999,
+    image: "/placeholder",
+    hoverImage: "/placeholder",
+    color: "from-blue-600 to-blue-800",
+    hoverColor: "from-blue-700 to-blue-900",
+  },
+];
+
+export const bestsellerProducts: Product[] = [
+  {
+    id: 7,
+    name: "Barbie Pink Ombre' Sequin Saree",
+    type: "Saree",
+    price: 6999,
+    image: "/placeholder",
+    hoverImage: "/placeholder",
+    color: "from-pink-400 to-fuchsia-500",
+    hoverColor: "from-pink-500 to-fuchsia-600",
+  },
+  {
+    id: 8,
+    name: "Black and Grey Ombre' Sequin Saree",
+    type: "Saree",
+    price: 6999,
+    image: "/placeholder",
+    hoverImage: "/placeholder",
+    color: "from-gray-600 to-gray-900",
+    hoverColor: "from-gray-700 to-black",
+  },
+  {
+    id: 9,
+    name: "Blush Cream Knitted Sequin Saree",
+    type: "Saree",
+    price: 5999,
+    image: "/placeholder",
+    hoverImage: "/placeholder",
+    color: "from-rose-100 to-rose-200",
+    hoverColor: "from-rose-200 to-rose-300",
+  },
+  {
+    id: 10,
+    name: "Enigmatic Elegance Dual-Shade Maroon-Green Satin Saree",
+    type: "Saree",
+    price: 3499,
+    image: "/placeholder",
+    hoverImage: "/placeholder",
+    color: "from-red-900 to-green-900",
+    hoverColor: "from-red-800 to-green-800",
+  },
+  {
+    id: 11,
+    name: "Pink Lilac Metallic Chiffon Saree",
+    type: "Saree",
+    price: 3999,
+    originalPrice: 4499,
+    discount: 11,
+    image: "/placeholder",
+    hoverImage: "/placeholder",
+    color: "from-pink-300 to-purple-300",
+    hoverColor: "from-pink-400 to-purple-400",
+  },
+  {
+    id: 12,
+    name: "Emerald Green Sequin Saree",
+    type: "Saree",
+    price: 5999,
+    image: "/placeholder",
+    hoverImage: "/placeholder",
+    color: "from-emerald-500 to-emerald-700",
+    hoverColor: "from-emerald-600 to-emerald-800",
+  },
+];
+
+export const exclusiveProducts: Product[] = [
+  {
+    id: 13,
+    name: "Metallic Purple Satin Saree",
+    type: "Saree",
+    price: 2942,
+    originalPrice: 4999,
+    discount: 41,
+    image: "/placeholder",
+    hoverImage: "/placeholder",
+    color: "from-purple-500 to-purple-700",
+    hoverColor: "from-purple-600 to-purple-800",
+  },
+  {
+    id: 14,
+    name: "Born Pretty Chevron Satin Saree",
+    type: "Saree",
+    price: 3999,
+    originalPrice: 4499,
+    discount: 11,
+    image: "/placeholder",
+    hoverImage: "/placeholder",
+    color: "from-pink-300 to-pink-500",
+    hoverColor: "from-pink-400 to-pink-600",
+  },
+  {
+    id: 15,
+    name: "Black Impression Net Saree",
+    type: "Saree",
+    price: 3999,
+    originalPrice: 4999,
+    discount: 20,
+    image: "/placeholder",
+    hoverImage: "/placeholder",
+    color: "from-gray-800 to-black",
+    hoverColor: "from-gray-700 to-gray-900",
+  },
+  {
+    id: 16,
+    name: "Black And Gold Impression Georgette Saree",
+    type: "Saree",
+    price: 3999,
+    originalPrice: 4499,
+    discount: 11,
+    image: "/placeholder",
+    hoverImage: "/placeholder",
+    color: "from-yellow-600 to-gray-900",
+    hoverColor: "from-yellow-500 to-gray-800",
+  },
+  {
+    id: 17,
+    name: "Fuchsia Black Surprise Saree",
+    type: "Saree",
+    price: 4521,
+    originalPrice: 4999,
+    discount: 10,
+    image: "/placeholder",
+    hoverImage: "/placeholder",
+    color: "from-fuchsia-600 to-gray-900",
+    hoverColor: "from-fuchsia-500 to-gray-800",
+  },
+  {
+    id: 18,
+    name: "Golden Shimmer Saree",
+    type: "Saree",
+    price: 4499,
+    originalPrice: 5499,
+    discount: 18,
+    image: "/placeholder",
+    hoverImage: "/placeholder",
+    color: "from-yellow-400 to-amber-500",
+    hoverColor: "from-yellow-500 to-amber-600",
+  },
+];
+
+export const heroSlides = [
+  {
+    id: 1,
+    title: "Blouse Collection",
+    color: "from-rose-400 to-rose-600",
+    href: "#",
+  },
+  {
+    id: 2,
+    title: "2 PC Set",
+    color: "from-purple-400 to-purple-600",
+    href: "#",
+  },
+  {
+    id: 3,
+    title: "Wedding Collection",
+    color: "from-red-400 to-red-600",
+    href: "#",
+  },
+  {
+    id: 4,
+    title: "Saree",
+    color: "from-pink-400 to-pink-600",
+    href: "#",
+  },
+  {
+    id: 5,
+    title: "Party Wear",
+    color: "from-indigo-400 to-indigo-600",
+    href: "#",
+  },
+  {
+    id: 6,
+    title: "Jewellery",
+    color: "from-yellow-400 to-yellow-600",
+    href: "#",
+  },
+  {
+    id: 7,
+    title: "Men's",
+    color: "from-blue-400 to-blue-600",
+    href: "#",
+  },
+  {
+    id: 8,
+    title: "Sequin Sarees",
+    color: "from-teal-400 to-teal-600",
+    href: "#",
+  },
+];
+
+export const categories = [
+  {
+    id: 1,
+    name: "Sarees",
+    color: "from-pink-300 to-rose-400",
+    featured: true,
+    href: "#",
+  },
+  {
+    id: 2,
+    name: "Suits",
+    color: "from-purple-300 to-purple-500",
+    href: "#",
+  },
+  {
+    id: 3,
+    name: "Blouses",
+    color: "from-red-300 to-red-500",
+    href: "#",
+  },
+  {
+    id: 4,
+    name: "Jewellery",
+    color: "from-yellow-300 to-amber-400",
+    href: "#",
+  },
+  {
+    id: 5,
+    name: "Ready to Wear",
+    color: "from-teal-300 to-teal-500",
+    href: "#",
+  },
+  {
+    id: 6,
+    name: "Accessories",
+    color: "from-gray-300 to-gray-500",
+    href: "#",
+  },
+];
+
+export const blogPosts = [
+  {
+    id: 1,
+    title: "How to Wear and Style a Banarasi Saree Perfectly",
+    image: "/placeholder",
+    color: "from-orange-300 to-red-400",
+    href: "#",
+  },
+  {
+    id: 2,
+    title: "Can sarees be worn in all seasons? Sarees for Every Season",
+    image: "/placeholder",
+    color: "from-green-300 to-teal-400",
+    href: "#",
+  },
+  {
+    id: 3,
+    title: "Is Chiffon a Luxury Fabric? Is it Difficult to Wear?",
+    image: "/placeholder",
+    color: "from-pink-300 to-purple-400",
+    href: "#",
+  },
+  {
+    id: 4,
+    title: "Occasions and Styling Tips for Satin Sarees",
+    image: "/placeholder",
+    color: "from-blue-300 to-indigo-400",
+    href: "#",
+  },
+];
